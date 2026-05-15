@@ -1,1 +1,0 @@
-# ascm-car-rental-user-service-api
